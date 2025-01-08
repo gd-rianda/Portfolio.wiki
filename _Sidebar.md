@@ -1,4 +1,4 @@
-[Home] (https://github.com/gd-rianda/Portfolio/wiki)
+* [Home] (https://github.com/gd-rianda/Portfolio/wiki)
 
 *Western Forest Products*
 
