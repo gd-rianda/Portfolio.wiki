@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li>Western Forest Products
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Assembly Line</li>
+      <li>Kiln Energy Sheet</li>
     </ul>
 </li>
 </ul>
