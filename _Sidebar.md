@@ -1,13 +1,13 @@
-* [Home](https://github.com/gd-rianda/Portfolio/wiki)
+**[Home](https://github.com/gd-rianda/Portfolio/wiki)**
 
-*Western Forest Products*
+**Western Forest Products**
 
 * [Exit Re-entry] 
 * [Kiln Energy Sheet]
 * [Paper Stand Design]
 * [Outfeed Safety Design Projects]
 
-*OPEnS Lab*
+**OPEnS Lab**
 
 * [Weather Chimes] 
 * [3D Printer Improvements]
