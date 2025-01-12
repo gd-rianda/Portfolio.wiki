@@ -3,7 +3,7 @@
 ## Western Forest Products
 
 * [Exit Re-entry](https://github.com/gd-rianda/Portfolio/wiki/Exit-Re%E2%80%90Entry) 
-* [Kiln Energy Sheet]
+* [Kiln Energy Sheet](https://github.com/gd-rianda/Portfolio/wiki/Kiln-Energy-Sheet)
 * [Paper Stand Design]
 * [Outfeed Safety Design Projects]
 
