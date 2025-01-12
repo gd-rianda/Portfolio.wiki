@@ -1,4 +1,3 @@
-# Portfolio Home
 <p align="center">
     <img src="https://github.com/user-attachments/assets/c8e224ae-a41f-47d3-bb49-12a97e1472e1">
 </p>
