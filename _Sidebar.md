@@ -4,7 +4,7 @@
 
 * [Exit Re-entry](https://github.com/gd-rianda/Portfolio/wiki/Exit-Re%E2%80%90Entry) 
 * [Kiln Energy Sheet](https://github.com/gd-rianda/Portfolio/wiki/Kiln-Energy-Sheet)
-* [Paper Stand Design]
+* [Paper Stand Design](https://github.com/gd-rianda/Portfolio/wiki/Paper-Roll-Stands)
 * [Outfeed Safety Design Projects]
 
 ## OPEnS Lab
