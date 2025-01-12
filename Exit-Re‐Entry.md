@@ -2,7 +2,6 @@
 
 ![PXL_20230629_182146904](https://github.com/user-attachments/assets/b962e079-16b6-444e-8853-ba7a5e8cd3e2)
 
-
 The goal of this project was to identify the bottleneck for the slowest product on the planar production feed line and implement a solution to improve production efficiency and output for the slowest product (half-packs) 
 
 The first step was gather data for the production volume of each size of product throughout the planar production line. A spreadsheet was made to calculate maximum volume of each product at 100% efficiency at all stations. A snippet of this spreadsheet is shown below. 
