@@ -9,7 +9,7 @@
 
 ## OPEnS Lab
 
-* [Weather Chimes] 
+* [Weather Chimes](https://github.com/gd-rianda/Portfolio/wiki/Weather-Chimes)
 * [3D Printer Improvements]
 * [TAHMO Design Improvements]
 * [Antenna Mounts]
