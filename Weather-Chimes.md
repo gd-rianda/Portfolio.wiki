@@ -1,6 +1,8 @@
 # Weather Chimes Design and Manufacturing
 
 **Goal:** Be the mechanical lead for the team, designing and manufacturing components for the weather chimes project. This included sensor housings, mounting system for the unit itself, and more outlined below. Meet weekly with the interdisciplinary team and documentation of designs and processes.  
+![image](https://github.com/user-attachments/assets/130259c9-b5b3-4bc8-9ebf-d326d9096001)
+
 
 ## Osmopod Sensor Housing
 
