@@ -8,5 +8,6 @@ This project happened over summer of 2022. None of the 8 3D printers were workin
 
 **Printer Repairs:** Each printer faced challenges with printing from needing the new firmware installed, un-level beds, broken extruder pieces, and more. As I repaired each printer, I kept documentation of each problem and how I had diagnosed it. Once all of this was complied, I included in the document how to go about repairing based on the diagnosis/issue creating a repair guide for the lab that anyone could use. The document featured step by step instructions, links to relevant video tutorials and firmware sites, and settings for how to get the best print. 
 
+![image](https://github.com/user-attachments/assets/5a913f75-14cf-489d-befa-e0eb7f26f930)
 
 There were significant challenges with a few printers that had to have their motherboards swapped and still had trouble printing with the ASA filament as it maxed out the Creality 3D Printers settings. All eight were in working order again reliably, but only 3 were able to print ASA. Upon discussion with the lab supervisor, this was satisfactory as the other 5 printers could use PETG to make prototype parts. 
