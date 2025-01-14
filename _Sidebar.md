@@ -12,7 +12,7 @@
 * [Weather Chimes](https://github.com/gd-rianda/Portfolio/wiki/Weather-Chimes)
 * [3D Printer Improvements](https://github.com/gd-rianda/Portfolio/wiki/3D-Printer-Repairs-and-Improvements)
 * [TAHMO Design Improvements](https://github.com/gd-rianda/Portfolio/wiki/TAHMO-Rain-Sensor) 
-* [Antenna Mounts]
+* [Antenna Mounts](https://github.com/gd-rianda/Portfolio/wiki/Slide-Sentinel-Antenna-Mounts)
 
 ## Academic 
 
